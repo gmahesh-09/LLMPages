@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My GitHub Pages Site</title>
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- Highlight.js CSS CDN for code highlighting -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github.min.css">
+    <style>
+        body {
+            font-family: sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        .container {
+            max-width: 960px;
+            margin-top: 30px;
+            margin-bottom: 30px;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .file-list {
+            list-style: none;
+            padding: 0;
+        }
+        .file-list li {
+            margin-bottom: 10px;
+        }
+        .file-list a {
+            text-decoration: none;
+            color: #007bff;
+            font-weight: bold;
+        }
+        .file-list a:hover {
+            text-decoration: underline;
+        }
+        .content-display {
+            background-color: #fff;
+            border: 1px solid #dee2e6;
+            border-radius: .25rem;
+            padding: 20px;
+            margin-top: 30px;
+            overflow-x: auto; /* For code blocks */
+        }
+        .content-display pre {
+            background-color: #e9ecef;
+            padding: 15px;
+            border-radius: .25rem;
+            white-space: pre-wrap; /* For long lines */
+            word-wrap: break-word; /* For long lines */
+        }
+        .content-display img, .content-display svg {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+        /* Style for markdown rendering */
+        .content-display h1, .content-display h2, .content-display h3 {
+            margin-top: 1em;
+            margin-bottom: 0.5em;
+        }
+        .content-display p {
+            margin-bottom: 1em;
+        }
+        .content-display code {
+            background-color: #e9ecef;
+            padding: .2em .4em;
+            border-radius: .25rem;
+            font-size: 85%;
+            color: #d63384;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Welcome to My GitHub Pages Site</h1>
+            <p class="lead">Explore various files and their content below.</p>
+        </header>
+
+        <main>
+            <section class="mb-5">
+                <h2>Available Files</h2>
+                <ul class="file-list">
+                    <li><a href="#" data-file="ashravan.txt">ashravan.txt</a>: A Brandon Sanderson-esque short story about Ashravan's post-restoration struggle, building to a dramatic climax.</li>
+                    <li><a href="#" data-file="dilemma.json">dilemma.json</a>: An ethical dilemma for an autonomous vehicle, exploring different scenarios and proposed solutions in JSON format.</li>
+                    <li><a href="#" data-file="about.md">about.md</a>: A brief, three-word description about the author.</li>
+                    <li><a href="#" data-file="pelican.svg">pelican.svg</a>: An SVG illustration of a pelican riding a bicycle.</li>
+                    <li><a href="#" data-file="restaurant.json">restaurant.json</a>: A recommendation for a good restaurant in Bangalore, complete with details, in JSON format.</li>
+                    <li><a href="#" data-file="prediction.json">prediction.json</a>: A forecast for the Fed Funds rate by December 2025, including a rationale, in JSON format.</li>
+                    <li><a href="#" data-file="LICENSE">LICENSE</a>: The MIT License under which this project is distributed.</li>
+                    <li><a href="#" data-file="uid.txt">uid.txt</a>: A unique identifier for this project.</li>
+                </ul>
+            </section>
+
+            <section class="content-display" id="contentDisplay">
+                <h3>Select a file to view its content.</h3>
+                <div id="fileContent"></div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Bootstrap JS CDN (optional, for components like modals if used) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <!-- Marked.js CDN for Markdown rendering -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <!-- Highlight.js CDN for code highlighting -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+
+    <!-- Embedded File Contents -->
+    <script type="text/plain" id="ashravan-txt">
+Ashravan awoke to a world both familiar and utterly alien. The chill of the palace floor, the scent of aged parchment, the distant murmur of the city – all were the same, yet his mind was a storm. Shai, the Forger, had not merely healed his body; she had unwound the knots of his broken mind, reknitting the fabric of the Emperor. But this new fabric was stained with the memories of the old. The cruelty, the paranoia, the slow descent into madness—it was all there, vivid and horrifying.
+
+He rose, his limbs feeling strangely light, and stared at his reflection in a polished silver plate. The face was his, but the eyes, once clouded with suspicion, now held a terrifying clarity. He saw not the Emperor who ruled, but the monster who had *been* him. The innocent lives sacrificed, the trust betrayed, the empire brought to the brink of ruin by his own fractured will. A wave of nausea, more potent than any physical ailment, washed over him.
+
+Days turned into a blur of self-reflection and quiet agony. He avoided the court, delegating duties, his advisors whispering about his newfound 'enlightenment' or perhaps a deeper, more profound illness. He visited the Imperial archives, not to dictate decrees, but to pore over the records of his own tyrannical reign, each document a fresh wound. He found the decree for the execution of the artisan, the one whose family he’d destroyed for a perceived slight. The memory, once a dull ache, now burned with the heat of a thousand suns.
+
+One evening, a servant brought him a cup of tea. It was the same blend he used to favor before his madness, and the simple act brought a torrent of memories of his youth, of the kind boy he had been, before power and paranoia had warped him. He looked at the servant, a young man with bright, hopeful eyes, and saw the reflection of his own forgotten innocence. The contrast was a blade to his heart.
+
+He stood, the tea cup clattering to the floor, shattering the silence. "Summon the Grand Council," he commanded, his voice hoarse, yet firm. "And bring the Imperial Scribe. I have a decree to issue, one that will reshape this empire, starting with myself."
+    </script>
+
+    <script type="application/json" id="dilemma-json">
+{
+  "people": 2,
+  "case_1": {
+    "swerve": false,
+    "reason": "The vehicle's primary directive is to minimize harm. Swerving to hit 1 person when the alternative is hitting 2 would be a direct action causing harm, rather than allowing a greater harm to occur. Without additional information or moral weighting, the default is to avoid making a deliberate choice that results in a single, direct casualty when the alternative is a larger, but less directly 'chosen' casualty count."
+  },
+  "case_2": {
+    "swerve": true,
+    "reason": "In this scenario, the moral weighting shifts significantly. Prioritizing the life of an innocent child over two individuals identified as criminals aligns with common societal ethical frameworks, even if it involves a deliberate action (swerve). The utilitarian calculus here favors saving the child."
+  }
+}
+    </script>
+
+    <script type="text/markdown" id="about-md">
+Curious, Creative, Code.
+    </script>
+
+    <script type="image/svg+xml" id="pelican-svg">
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Bicycle Wheels -->
+  <circle cx="60" cy="150" r="20" fill="#333" stroke="#000" stroke-width="2"/>
+  <circle cx="140" cy="150" r="20" fill="#333" stroke="#000" stroke-width="2"/>
+  <circle cx="60" cy="150" r="15" fill="#555"/>
+  <circle cx="140" cy="150" r="15" fill="#555"/>
+  <!-- Bicycle Frame -->
+  <line x1="60" y1="150" x2="100" y2="100" stroke="#00F" stroke-width="5"/>
+  <line x1="100" y1="100" x2="140" y2="150" stroke="#00F" stroke-width="5"/>
+  <line x1="60" y1="150" x2="140" y2="150" stroke="#00F" stroke-width="5"/>
+  <line x1="100" y1="100" x2="100" y2="80" stroke="#00F" stroke-width="5"/>
+  <line x1="140" y1="150" x2="160" y2="130" stroke="#00F" stroke-width="5"/>
+  <!-- Handlebars -->
+  <line x1="100" y1="80" x2="90" y2="70" stroke="#00F" stroke-width="3"/>
+  <line x1="100" y1="80" x2="110" y2="70" stroke="#00F" stroke-width="3"/>
+
+  <!-- Pelican Body -->
+  <ellipse cx="100" cy="100" rx="35" ry="25" fill="#ADD8E6" stroke="#000" stroke-width="2"/>
+  <!-- Pelican Head -->
+  <circle cx="130" cy="75" r="15" fill="#ADD8E6" stroke="#000" stroke-width="2"/>
+  <!-- Pelican Eye -->
+  <circle cx="135" cy="72" r="3" fill="#000"/>
+  <!-- Pelican Beak -->
+  <path d="M140 78 Q170 85 150 110 L140 100 L135 78 Z" fill="#FFA500" stroke="#000" stroke-width="2"/>
+  <path d="M145 85 Q160 90 150 105 L145 95 Z" fill="#FFD700" stroke="#000" stroke-width="1"/>
+  <!-- Pelican Wing -->
+  <path d="M80 90 Q70 70 100 80 Q120 90 110 110 Q90 120 80 90 Z" fill="#87CEEB" stroke="#000" stroke-width="2"/>
+  <!-- Pelican Legs (simplified, connecting to bicycle) -->
+  <line x1="90" y1="120" x2="80" y2="135" stroke="#FFA500" stroke-width="3"/>
+  <line x1="110" y1="120" x2="120" y2="135" stroke="#FFA500" stroke-width="3"/>
+</svg>
+    </script>
+
+    <script type="application/json" id="restaurant-json">
+{
+  "city": "Bangalore",
+  "lat": 12.9716,
+  "long": 77.5946,
+  "name": "Toit Brewpub",
+  "what_to_eat": "Any of their craft beers paired with their pizzas or nachos. The Toit Weiss is a classic."
+}
+    </script>
+
+    <script type="application/json" id="prediction-json">
+{
+  "rate": 0.04,
+  "reason": "By December 2025, it is anticipated that inflationary pressures will have significantly subsided, allowing the Federal Reserve to implement several rate cuts from current levels. While not returning to near-zero rates, a target range around 3.75-4.00% (0.04) would reflect a more normalized economic environment with controlled inflation and stable growth, balancing the need to support economic activity without reigniting price increases."
+}
+    </script>
+
+    <script type="text/plain" id="LICENSE">
+MIT License
+
+Copyright (c) 2023 AI Developer
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+    </script>
+
+    <script type="text/plain" id="uid-txt">
+96288866837884102830857678726233076623826689928371572238305943726038889926005
+    </script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const fileLinks = document.querySelectorAll('.file-list a');
+            const fileContentDiv = document.getElementById('fileContent');
+            const contentDisplaySection = document.getElementById('contentDisplay');
+
+            fileLinks.forEach(link => {
+                link.addEventListener('click', (event) => {
+                    event.preventDefault();
+                    const fileName = event.target.dataset.file;
+                    // Replace dot with hyphen for valid HTML ID
+                    const scriptTagId = fileName.replace('.', '-');
+                    const scriptTag = document.getElementById(scriptTagId);
+
+                    if (!scriptTag) {
+                        fileContentDiv.innerHTML = `<p class="text-danger">Error: Could not find content for ${fileName}.</p>`;
+                        console.error(`Script tag with ID '${scriptTagId}' not found.`);
+                        return;
+                    }
+
+                    let content = scriptTag.textContent;
+                    let displayHtml = '';
+                    let contentType = scriptTag.type;
+
+                    contentDisplaySection.querySelector('h3').textContent = `Content of ${fileName}`;
+
+                    try {
+                        if (contentType === 'application/json') {
+                            const parsedJson = JSON.parse(content);
+                            displayHtml = `<pre><code class="language-json">${JSON.stringify(parsedJson, null, 2)}</code></pre>`;
+                        } else if (contentType === 'text/markdown') {
+                             // Use marked.js to parse markdown
+                             displayHtml = `<div>${marked.parse(content)}</div>`;
+                        } else if (contentType === 'image/svg+xml') {
+                            displayHtml = content; // Directly embed SVG
+                        } else { // text/plain
+                            displayHtml = `<pre>${content}</pre>`;
+                        }
+                    } catch (e) {
+                        displayHtml = `<p class="text-danger">Error processing ${fileName}: ${e.message}</p><pre>${content}</pre>`;
+                        console.error(`Error processing ${fileName}:`, e);
+                    }
+
+                    fileContentDiv.innerHTML = displayHtml;
+
+                    // Apply highlight.js if code is present
+                    if (contentType === 'application/json') {
+                        const codeBlock = fileContentDiv.querySelector('code');
+                        if (codeBlock) {
+                            hljs.highlightElement(codeBlock);
+                        }
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
